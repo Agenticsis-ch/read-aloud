@@ -115,7 +115,7 @@ Panels stack vertically: TextInput on top, PlaybackPanel below. Controls are ful
 ### FooterCTA
 
 - **Position:** Fixed bottom, h-12, z-50
-- **Copy:** "Want this tool for your brand? info@agenticsis.top -- we build AI-powered tools for your business."
+- **Copy:** "Want this tool for your brand? info@agenticsis.ch -- we build AI-powered tools for your business."
 - **Style:** text-[13px], #A3A3A3. Email in violet (#8b5cf6), mailto: link
 - **Background:** #0A0A0A, border-top #262626
 
@@ -135,7 +135,7 @@ Panels stack vertically: TextInput on top, PlaybackPanel below. Controls are ful
 
 ### Footer CTA
 - **Position:** Fixed bottom bar
-- **Copy:** "Want this tool for your brand? info@agenticsis.top -- we build AI-powered tools for your business."
+- **Copy:** "Want this tool for your brand? info@agenticsis.ch -- we build AI-powered tools for your business."
 - **Style:** Muted, subtle. Email in violet as mailto: link.
 
 ---
